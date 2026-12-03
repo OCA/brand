@@ -18,7 +18,11 @@ brand
 
 [//]: # (addons)
 
-This part will be replaced when running the oca-gen-addons-table script from OCA/maintainer-tools.
+Available addons
+----------------
+addon | version | maintainers | summary
+--- | --- | --- | ---
+[product_brand](product_brand/) | 20.0.1.0.0 |  | Product Brand Manager
 
 [//]: # (end addons)
 
