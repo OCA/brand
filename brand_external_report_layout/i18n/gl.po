@@ -6,309 +6,374 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: brand_external_report_layout
 #: model_terms:ir.ui.view,arch_db:brand_external_report_layout.res_brand_form_view
+#, fuzzy
 msgid ""
 "<i class=\"o_button_icon oi oi-fw oi-arrow-right me-1\"/>\n"
 "                        <span>Configure Document Layout</span>"
 msgstr ""
+"<i class=\"o_button_icon oi oi-fw oi-arrow-right me-1\"/>\n"
+"                        <span>Configurar o deseño do documento</span>"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__account_number
+#, fuzzy
 msgid "Account Number"
-msgstr ""
+msgstr "Número de conta"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,help:brand_external_report_layout.field_brand_document_layout__report_header
 #: model:ir.model.fields,help:brand_external_report_layout.field_res_brand__report_header
+#, fuzzy
 msgid ""
 "Appears by default on the top right corner of your printed documents (report"
 " header)."
 msgstr ""
+"Aparece de forma predeterminada na esquina superior dereita dos documentos "
+"impresos (cabeceira do informe)."
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__layout_background_image
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__layout_background_image
+#, fuzzy
 msgid "Background Image"
-msgstr ""
+msgstr "Imaxe de fondo"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields.selection,name:brand_external_report_layout.selection__res_brand__layout_background__blank
+#, fuzzy
 msgid "Blank"
-msgstr ""
+msgstr "Baleiro"
 
 #. module: brand_external_report_layout
 #: model:ir.model,name:brand_external_report_layout.model_res_brand
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__brand_id
+#, fuzzy
 msgid "Brand"
-msgstr ""
+msgstr "Marca"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__company_details
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__company_details
+#, fuzzy
 msgid "Brand Details"
-msgstr ""
+msgstr "Detalles da marca"
 
 #. module: brand_external_report_layout
 #: model:ir.model,name:brand_external_report_layout.model_brand_document_layout
+#, fuzzy
 msgid "Brand Document Layout"
-msgstr ""
+msgstr "Deseño do documento de marca"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__logo
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__logo
+#, fuzzy
 msgid "Brand Logo"
-msgstr ""
+msgstr "Logotipo da marca"
 
 #. module: brand_external_report_layout
 #: model_terms:ir.ui.view,arch_db:brand_external_report_layout.brand_document_layout_form_view
+#, fuzzy
 msgid "Brand document layout"
-msgstr ""
+msgstr "Deseño do documento de marca"
 
 #. module: brand_external_report_layout
 #: model_terms:ir.ui.view,arch_db:brand_external_report_layout.res_brand_form_view
+#, fuzzy
 msgid "Change Document Template"
-msgstr ""
+msgstr "Cambiar o modelo do documento"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__name
+#, fuzzy
 msgid "Company Name"
-msgstr ""
+msgstr "Nome da empresa"
 
 #. module: brand_external_report_layout
 #. odoo-python
 #: code:addons/brand_external_report_layout/models/res_brand.py:0
+#, fuzzy
 msgid "Configure your document layout"
-msgstr ""
+msgstr "Configure o deseño dos seus documentos"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__country_id
+#, fuzzy
 msgid "Country"
-msgstr ""
+msgstr "País"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields.selection,name:brand_external_report_layout.selection__res_brand__layout_background__custom
+#, fuzzy
 msgid "Custom"
-msgstr ""
+msgstr "Personalizado"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__custom_colors
+#, fuzzy
 msgid "Custom Colors"
-msgstr ""
+msgstr "Cores personalizadas"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__qr_code
+#, fuzzy
 msgid "Display QR-code on invoices"
-msgstr ""
+msgstr "Mostrar código QR nas facturas"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__external_report_layout_id
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__external_report_layout_id
+#, fuzzy
 msgid "Document Template"
-msgstr ""
+msgstr "Modelo de documento"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__email
+#, fuzzy
 msgid "Email"
-msgstr ""
+msgstr "Correo electrónico"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields.selection,name:brand_external_report_layout.selection__res_brand__font__fira_mono
+#, fuzzy
 msgid "Fira Mono"
-msgstr ""
+msgstr "Fira Mono"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__font
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__font
+#, fuzzy
 msgid "Font"
-msgstr ""
+msgstr "Tipo de letra"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,help:brand_external_report_layout.field_brand_document_layout__report_footer
 #: model:ir.model.fields,help:brand_external_report_layout.field_res_brand__report_footer
+#, fuzzy
 msgid "Footer text displayed at the bottom of all reports."
-msgstr ""
+msgstr "Texto mostrado no pé de páxina de todos os informes."
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__from_invoice
+#, fuzzy
 msgid "From Invoice"
-msgstr ""
+msgstr "De factura"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,help:brand_external_report_layout.field_brand_document_layout__company_details
 #: model:ir.model.fields,help:brand_external_report_layout.field_res_brand__company_details
+#, fuzzy
 msgid "Header text displayed at the top of all reports."
 msgstr ""
+"Texto de cabeceira que se mostra na parte superior de todos os informes."
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__is_company_details_empty
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__is_company_details_empty
+#, fuzzy
 msgid "Is Company Details Empty"
-msgstr ""
+msgstr "Os detalles da compañía están baleiros?"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields.selection,name:brand_external_report_layout.selection__res_brand__font__lato
+#, fuzzy
 msgid "Lato"
-msgstr ""
+msgstr "Lato"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__layout_background
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__layout_background
+#, fuzzy
 msgid "Layout Background"
-msgstr ""
+msgstr "Fondo de deseño"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__logo_primary_color
+#, fuzzy
 msgid "Logo Primary Color"
-msgstr ""
+msgstr "Cor primaria do logotipo"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__logo_secondary_color
+#, fuzzy
 msgid "Logo Secondary Color"
-msgstr ""
+msgstr "Cor secundaria do logotipo"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields.selection,name:brand_external_report_layout.selection__res_brand__font__montserrat
+#, fuzzy
 msgid "Montserrat"
-msgstr ""
+msgstr "Montserrat"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields.selection,name:brand_external_report_layout.selection__res_brand__font__open_sans
+#, fuzzy
 msgid "Open Sans"
-msgstr ""
+msgstr "Open Sans"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields.selection,name:brand_external_report_layout.selection__res_brand__font__oswald
+#, fuzzy
 msgid "Oswald"
-msgstr ""
+msgstr "Oswald"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__paperformat_id
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__paperformat_id
+#, fuzzy
 msgid "Paper format"
-msgstr ""
+msgstr "Formato de papel"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__partner_id
+#, fuzzy
 msgid "Partner"
-msgstr ""
+msgstr "Contacto"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__phone
+#, fuzzy
 msgid "Phone"
-msgstr ""
+msgstr "Teléfono"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__preview
+#, fuzzy
 msgid "Preview"
-msgstr ""
+msgstr "Vista previa"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__preview_logo
+#, fuzzy
 msgid "Preview logo"
-msgstr ""
+msgstr "Vista previa do logotipo"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__primary_color
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__primary_color
+#, fuzzy
 msgid "Primary Color"
-msgstr ""
+msgstr "Cor primaria"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields.selection,name:brand_external_report_layout.selection__res_brand__font__raleway
+#, fuzzy
 msgid "Raleway"
-msgstr ""
+msgstr "Raleway"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__report_footer
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__report_footer
+#, fuzzy
 msgid "Report Footer"
-msgstr ""
+msgstr "Pé de páxina do informe"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__report_header
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__report_header
+#, fuzzy
 msgid "Report Header"
-msgstr ""
+msgstr "Cabeceira do informe"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__report_layout_id
+#, fuzzy
 msgid "Report Layout"
-msgstr ""
+msgstr "Deseño do informe"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields.selection,name:brand_external_report_layout.selection__res_brand__font__roboto
+#, fuzzy
 msgid "Roboto"
-msgstr ""
+msgstr "Roboto"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__secondary_color
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_res_brand__secondary_color
+#, fuzzy
 msgid "Secondary Color"
-msgstr ""
+msgstr "Cor secundaria"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields.selection,name:brand_external_report_layout.selection__res_brand__font__tajawal
+#, fuzzy
 msgid "Tajawal"
-msgstr ""
+msgstr "Tajawal"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__vat
+#, fuzzy
 msgid "Tax ID"
-msgstr ""
+msgstr "NIF"
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,help:brand_external_report_layout.field_brand_document_layout__vat
+#, fuzzy
 msgid ""
 "The Tax Identification Number. Values here will be validated based on the "
 "country format. You can use '/' to indicate that the partner is not subject "
 "to tax."
 msgstr ""
+"O número de identificación fiscal. Os valores establecidos aquí validaranse "
+"segundo o formato do país. Pode utilizar \"/\" para indicar que o contacto "
+"non está suxeito a impostos."
 
 #. module: brand_external_report_layout
 #: model:ir.model.fields,field_description:brand_external_report_layout.field_brand_document_layout__website
+#, fuzzy
 msgid "Website Link"
-msgstr ""
+msgstr "Ligazón ao sitio web"
